@@ -9,8 +9,8 @@
 @PATH _ROOT _posZone _defZone _definition _headerZone _LINE 
 
 @POST
-L("con") = MakeCountCon(X("con",3),"variation");
-addstrval(L("con"),"text",N("$text",2));
+L.con = MakeCountCon(X3.con,"variation");
+addstrval(L.con,"text",N2.$text);
 singler(2,2);
 
 @RULES

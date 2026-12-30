@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-N("pronunciation") = makeconcept(G("word"),"pronunciation");
+N.pronunciation = makeconcept(G.word,"pronunciation");
 
 @RULES
 _xNIL <-
@@ -17,7 +17,7 @@ _xNIL <-
 	@@
 
 @POST
-N("synonym") = makeconcept(G("word"),"synonym");
+N.synonym = makeconcept(G.word,"synonym");
 
 @RULES
 _xNIL <-
@@ -26,7 +26,7 @@ _xNIL <-
 
 
 @POST
-N("derivedTerms") = makeconcept(G("word"),"derivedTerms");
+N.derivedTerms = makeconcept(G.word,"derivedTerms");
 
 @RULES
 _xNIL <-
@@ -34,7 +34,7 @@ _xNIL <-
 	@@
 
 @POST
-N("translation") = makeconcept(G("word"),"translation");
+N.translation = makeconcept(G.word,"translation");
 
 @RULES
 _xNIL <-

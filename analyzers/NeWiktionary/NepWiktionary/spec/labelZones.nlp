@@ -9,21 +9,21 @@
 @NODES _ROOT
 
 @POST
-if (N("header",1) == "नेपाली")  
+if (N1.header == "नेपाली")  
 	group(1,1,"_nepali");
-else if (N("header",1) == "उच्चारण")
+else if (N1.header == "उच्चारण")
 	group(1,1,"_pronunciations");
-else if (N("header",1) == "पदवर्ग")  
+else if (N1.header == "पदवर्ग")  
 	group(1,1,"_partofspeech");
-else if (N("header",1) == "अर्थ") 
+else if (N1.header == "अर्थ") 
 	group(1,1,"_definition");
-else if (N("header",1) == "उदाहरण")  
+else if (N1.header == "उदाहरण")  
 	group(1,1,"_example");
-else if (N("header",1) == "समानार्थी शब्द")  
+else if (N1.header == "समानार्थी शब्द")  
 	group(1,1,"_synonyms");
-else if (N("header",1) == "व्युत्पन्न सर्तहरू")  
+else if (N1.header == "व्युत्पन्न सर्तहरू")  
 	group(1,1,"_derivedTerms");
-else if (N("header",1) == "अनुवाद")  
+else if (N1.header == "अनुवाद")  
 	group(1,1,"_translations");
 
 @RULES

@@ -9,7 +9,7 @@
 @PATH _ROOT _posZone _defZone _definition _headerZone _LINE
 
 @POST
-addstrval(X("con",6),"text",N("text",1));
+addstrval(X6.con,"text",N1.text);
 
 @RULES
 _xNIL <-

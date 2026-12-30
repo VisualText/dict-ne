@@ -9,9 +9,9 @@
 @PATH _ROOT _pronunciations _headerZone _LINE
 
 @POST
-addstrval(X("pronunciation",2),"phonemic",N("$text",1));
+addstrval(X2.pronunciation,"phonemic",N1.$text);
 
-"debug.txt" << N("$text",1) << "\n";
+"debug.txt" << N1.$text << "\n";
 @RULES
 _xNIL <-  
 	_phonemic					### (1)

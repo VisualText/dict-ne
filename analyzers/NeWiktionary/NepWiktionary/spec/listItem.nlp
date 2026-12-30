@@ -9,7 +9,7 @@
 @NODES _LINE
 
 @POST
-S("text",2) = N("$text",2);
+S("text",2) = N2.$text;
 singler(2,2);
 
 @RULES

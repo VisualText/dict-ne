@@ -9,7 +9,7 @@
 @PATH _ROOT _nepali _headerZone 
 
 @POST 
-G("word") = makeconcept(G("words"),N("$text",2));
+G.word = makeconcept(G.words,N2.$text);
 
 @RULES
 _xNIL <-

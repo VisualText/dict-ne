@@ -9,7 +9,7 @@
 @NODES _posZone
 
 @POST
-N("con",1) = MakeCountCon(X("con"),"definition");
+N1.con = MakeCountCon(X.con,"definition");
 
 @RULES
 _xNIL <-
