@@ -13,7 +13,7 @@
 <2,2> varz("header");
 
 @POST
-S("header") = N("header",1);
+S.header = N1.header;
 single();
 
 @RULES

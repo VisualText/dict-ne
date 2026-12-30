@@ -9,7 +9,7 @@
 @PATH _ROOT _derivedTerms _headerZone _LINE
 
 @POST
-S("con") = MakeCountCon(X("derivedTerms",2),"derived");
+S.con = MakeCountCon(X2.derivedTerms,"derived");
 single();
 
 @RULES

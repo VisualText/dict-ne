@@ -9,7 +9,7 @@
 @NODES _LINE
 
 @POST
-X("header",2) = N("$text",3);
+X2.header = N3.$text;
 single();
 
 @RULES

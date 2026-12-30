@@ -9,8 +9,8 @@
 @PATH _ROOT _posZone _defZone _definition _headerZone _LINE _item
 
 @POST
-L("con") = makeconcept(X("con",3),"text");
-addstrval(L("con"),"defText",N("$text",1));
+L.con = makeconcept(X3.con,"text");
+addstrval(L.con,"defText",N1.$text);
 singler(1,1);
 
 @RULES

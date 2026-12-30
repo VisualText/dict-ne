@@ -9,8 +9,8 @@
 @PATH _ROOT _translations _headerZone _LINE 
 
 @POST
-L("con") = MakeCountCon(X("language",3),"translation");
-addstrval(L("con"),"text",N("$text",1));
+L.con = MakeCountCon(X3.language,"translation");
+addstrval(L.con,"text",N1.$text);
 
 @RULES
 _xNIL <-

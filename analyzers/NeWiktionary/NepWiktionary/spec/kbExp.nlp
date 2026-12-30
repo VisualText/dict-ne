@@ -9,7 +9,7 @@
 @PATH _ROOT _posZone _defZone _definition _headerZone _LINE
 
 @POST
-X("con",6) = MakeCountCon(X("con",3),"explanation");
+X6.con = MakeCountCon(X3.con,"explanation");
 
 @RULES
 _xNIL <-

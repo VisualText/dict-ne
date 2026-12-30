@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-"ne-numbers.dict" << N("wordNE") << " lang=ne num=" << strsubst(N("numEN"),",",0) << "\n";
+"ne-numbers.dict" << N.wordNE << " lang=ne num=" << strsubst(N.numEN,",",0) << "\n";
 
 @RULES
 _xNIL <-

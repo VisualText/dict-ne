@@ -8,8 +8,8 @@
 
 @CODE
 
-G("words") = findconcept(findroot(),"words");
-if (!G("words")) G("words") = makeconcept(findroot(),"words");
+G.words = findconcept(findroot(),"words");
+if (!G.words) G.words = makeconcept(findroot(),"words");
 #rmchildren(G("words"));
 
 

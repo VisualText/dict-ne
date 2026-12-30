@@ -9,8 +9,8 @@
 @NODES _LINE
 
 @POST
-X("header",2) = N("$text",3);
-X("number",2) = NepaliNum(N("$text",4));
+X2.header = N3.$text;
+X2.number = NepaliNum(N4.$text);
 single();
 
 @RULES

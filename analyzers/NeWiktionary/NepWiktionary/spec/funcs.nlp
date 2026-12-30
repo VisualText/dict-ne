@@ -7,12 +7,12 @@
 ###############################################
 
 @DECL
-NepaliNum(L("numString")){
-	if (L("numString") == "१")
+NepaliNum(L.numString){
+	if (L.numString == "१")
 		return 1;
-	else if (L("numString") == "२")
+	else if (L.numString == "२")
 		return 2;
-	else if (L("numString") == "३")
+	else if (L.numString == "३")
 		return 3;
 }
 @@DECL

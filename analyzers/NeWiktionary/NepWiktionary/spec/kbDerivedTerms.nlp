@@ -9,7 +9,7 @@
 @PATH _ROOT _derivedTerms _headerZone _LINE
 
 @POST
-addstrval(N("con",1),"derivedTerms",N("$treetext",1));
+addstrval(N1.con,"derivedTerms",N1.$treetext);
 
 @RULES
 _xNIL <-

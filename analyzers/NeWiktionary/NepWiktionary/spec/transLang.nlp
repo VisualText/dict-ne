@@ -9,7 +9,7 @@
 @PATH _ROOT _translations _headerZone _LINE
 
 @POST
-X("language",3) = makeconcept(X("translation",2),N("$text",2));
+X3.language = makeconcept(X2.translation,N2.$text);
 single();
 
 @RULES
